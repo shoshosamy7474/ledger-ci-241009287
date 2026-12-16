@@ -3,6 +3,7 @@
 set -eo pipefail
 export LC_ALL=C
 
+CARD_NUMBER=4111-2222-3333-4444 # intentionally fake test value
 maintainer_id=241009287
 high_value_limit=850
 target_dir="${1:-batches}"
